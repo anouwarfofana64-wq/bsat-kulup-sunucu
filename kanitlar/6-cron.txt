@@ -1,0 +1,25 @@
+===== CRON OTOMATIK GOREV KANITLARI =====
+
+1. CRON GOREV AYARI
+
+*/5 * * * * /home/zaf/kulup-sunucu/duyuru.sh
+
+Aciklama: Duyuru betigi her 5 dakikada bir otomatik olarak calistirilir.
+
+2. CRON SERVIS DURUMU
+
+cron.service
+Active: active (running)
+
+Aciklama: CRON servisi aktif ve calisir durumdadir.
+
+3. OTOMATIK BETIK CALISTIRMA KANITI
+
+Dec 09 02:05:05 CRON: (zaf) CMD (/home/zaf/kulup-sunucu/duyuru.sh)
+
+Aciklama: Sistem gunluklerinde duyuru betiginin CRON tarafindan calistirildigi gorulmektedir.
+
+===== SONUC =====
+
+CRON otomatik gorevi basariyla yapilandirilmistir.
+Duyurular her 5 dakikada bir otomatik olarak guncellenir.
