@@ -2,10 +2,12 @@
 
 DUYURU="/home/zaf/kulup-sunucu/duyurular.txt"
 HEDEF="/srv/kulup/index.html"
-
 TEMP="/srv/kulup/index.html.tmp"
 
-cat > "$TEMP" <<'EOF'
+SAYI=$(grep -cve '^[[:space:]]*$' "$DUYURU")
+ZAMAN=$(date '+%d.%m.%Y %H:%M:%S')
+
+cat > "$TEMP" <<EOF
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -15,6 +17,8 @@ cat > "$TEMP" <<'EOF'
 <body>
     <h1>BSAT Kulubune Hos Geldiniz!</h1>
     <h2>Guncel Kulup Duyurulari</h2>
+    <p>Toplam Duyuru Sayisi: $SAYI</p>
+    <p>Son Guncelleme: $ZAMAN</p>
     <ul>
 EOF
 
