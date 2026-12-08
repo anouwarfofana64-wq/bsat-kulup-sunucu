@@ -1,15 +1,12 @@
-===== VERSION NGINX =====
+===== NGINX SURUMU =====
 nginx version: nginx/1.24.0 (Ubuntu)
-===== ETAT DU SERVICE =====
-active
-===== TEST HTTP =====
-HTTP/1.1 200 OK
-Server: nginx/1.24.0 (Ubuntu)
-Date: Tue, 08 Dec 2026 20:10:31 GMT
-Content-Type: text/html
-Content-Length: 615
-Last-Modified: Tue, 08 Dec 2026 20:02:14 GMT
-Connection: keep-alive
-ETag: "6b186246-267"
-Accept-Ranges: bytes
 
+===== NGINX SERVIS DURUMU =====
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-09 01:18:16 +03; 24min ago
+       Docs: man:nginx(8)
+   Main PID: 2052 (nginx)
+
+===== OTOMATIK BASLATMA DURUMU =====
+enabled
