@@ -1,0 +1,2 @@
+drwxrwxr-x 2 zaf kulup 4096 Dec  8 22:54 /srv/kulup
+kulup:x:1001:zaf

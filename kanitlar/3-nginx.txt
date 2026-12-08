@@ -1,0 +1,15 @@
+===== VERSION NGINX =====
+nginx version: nginx/1.24.0 (Ubuntu)
+===== ETAT DU SERVICE =====
+active
+===== TEST HTTP =====
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Tue, 08 Dec 2026 20:10:31 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Tue, 08 Dec 2026 20:02:14 GMT
+Connection: keep-alive
+ETag: "6b186246-267"
+Accept-Ranges: bytes
+

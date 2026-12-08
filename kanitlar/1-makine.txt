@@ -1,0 +1,12 @@
+===== MEMOIRE RAM =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       494Mi       7.2Gi       3.5Mi       135Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+===== ESPACE DISQUE =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.9G  954G   1% /
+===== COEURS PROCESSEUR =====
+8
+===== RESEAU ET ADRESSES IP =====
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             192.168.40.178/20 fe80::215:5dff:fe0c:6751/64 
