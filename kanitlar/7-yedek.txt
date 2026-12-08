@@ -1,0 +1,6 @@
+YEDEK KONTROLU
+Wed Dec  9 02:28:41 +03 2026
+total 4.0K
+-rw-r--r-- 1 zaf zaf 487 Dec  9 02:27 kulup-2026-12-09.tar.gz
+kulup/
+kulup/index.html
