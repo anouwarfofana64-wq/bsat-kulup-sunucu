@@ -1,0 +1,14 @@
+===== KULUP DUYURULARI =====
+
+Web sayfasi: http://localhost:8561
+
+Baslik: BSAT Kulubune Hos Geldiniz!
+
+Duyurular:
+- BSAT Kulubu Yeni Donem Kayitlari Basladi!
+- Linux ve Sunucu Yonetimi Egitimi Yakinda!
+- Kulup Uyeleri Icin Yeni Etkinlik Duyurusu!
+
+Durum: Duyurular basariyla yayinlandi.
+Sunucu: Nginx
+Port: 8561
