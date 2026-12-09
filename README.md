@@ -79,7 +79,7 @@ Betiğin düzenli olarak çalışması için cron yapılandırıldı ve her 5 da
 
 Yeni bir duyuru eklenerek otomatik güncelleme kontrol edildi.
 
-Kanıt dosyası: Kanıt dosyaları:
+ Kanıt dosyaları:
 
 - `kanitlar/4-cron.txt`
 - `kanitlar/5-duyuru.txt`
