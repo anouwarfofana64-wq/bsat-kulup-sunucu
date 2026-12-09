@@ -79,7 +79,11 @@ Betiğin düzenli olarak çalışması için cron yapılandırıldı ve her 5 da
 
 Yeni bir duyuru eklenerek otomatik güncelleme kontrol edildi.
 
-Kanıt dosyası: `kanitlar/4-cron.txt`
+Kanıt dosyası: Kanıt dosyaları:
+
+- `kanitlar/4-cron.txt`
+- `kanitlar/5-duyuru.txt`
+- `kanitlar/6-cron.txt`
 
 ### Adım 5 – Ağ Bağlantısının Kontrol Edilmesi
 
@@ -103,7 +107,10 @@ Nginx servisinin systemd günlükleri ve erişim günlükleri incelendi.
 
 Erişim günlüklerinde istemci IP adresi, istek zamanı, istenen sayfa ve HTTP yanıt kodu kontrol edildi.
 
-Kanıt dosyası: `kanitlar/6-gunluk.txt`
+Kanıt dosyası: Kanıt dosyaları:
+
+- `kanitlar/6-cron.txt`
+- `kanitlar/6-gunluk.txt`
 
 ### Adım 7 – Yedekleme İşlemi
 
