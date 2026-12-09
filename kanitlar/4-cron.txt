@@ -1,4 +1,5 @@
 ===== CRON CONFIGURATION =====
+
 # Edit this file to introduce tasks to be run by cron.
 # 
 # Each task to run has to be defined through a single line
@@ -23,5 +24,9 @@
 # 
 # m h  dom mon dow   command
 */5 * * * * /home/zaf/kulup-sunucu/duyuru.sh
-===== DUYURU SCRIPT PERMISSIONS =====
--rwxr-xr-x 1 zaf zaf 773 Dec  9 02:25 duyuru.sh
+
+===== SCRIPT PERMISSIONS =====
+-rwxr-xr-x 1 zaf zaf 773 Dec  9 02:25 /home/zaf/kulup-sunucu/duyuru.sh
+
+===== SCRIPT SYNTAX CHECK =====
+Bash syntax: OK
