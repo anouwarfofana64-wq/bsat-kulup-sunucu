@@ -60,7 +60,6 @@ Web sayfalarının kök dizini `/srv/kulup` olarak ayarlandı.
 Yapılandırma `nginx -t` komutuyla kontrol edildi ve Nginx servisi yeniden başlatılarak etkinleştirildi. Ayrıca sistem başlangıcında otomatik çalışması sağlandı.
 
 Kanıt dosyaları:
-
 - `kanitlar/3-nginx.txt`
 - `kanitlar/3-nginx-ayar.txt`
 
@@ -98,7 +97,6 @@ Sunucunun başarılı şekilde yanıt verdiği ve `200 OK` durum kodunu döndür
 Web sayfası ayrıca Windows tarayıcısı üzerinden kontrol edildi.
 
 Kanıt dosyaları:
-
 - `kanitlar/4-nginx-port.txt`
 - `kanitlar/5-ag.txt`
 
