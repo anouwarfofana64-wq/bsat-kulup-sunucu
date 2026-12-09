@@ -97,7 +97,10 @@ Sunucunun başarılı şekilde yanıt verdiği ve `200 OK` durum kodunu döndür
 
 Web sayfası ayrıca Windows tarayıcısı üzerinden kontrol edildi.
 
-Kanıt dosyası: `kanitlar/5-ag.txt`
+Kanıt dosyaları:
+
+- `kanitlar/4-nginx-port.txt`
+- `kanitlar/5-ag.txt`
 
 ### Adım 6 – Sistem Günlüklerinin İncelenmesi
 
@@ -107,7 +110,7 @@ Nginx servisinin systemd günlükleri ve erişim günlükleri incelendi.
 
 Erişim günlüklerinde istemci IP adresi, istek zamanı, istenen sayfa ve HTTP yanıt kodu kontrol edildi.
 
-Kanıt dosyası: Kanıt dosyaları:
+ Kanıt dosyaları:
 
 - `kanitlar/6-cron.txt`
 - `kanitlar/6-gunluk.txt`
