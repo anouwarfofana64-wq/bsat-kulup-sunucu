@@ -117,7 +117,6 @@ Oluşturulan arşivin içeriği açılmadan kontrol edildi.
 
 Kanıt dosyası: `kanitlar/7-yedek.txt`
 
-## 4. Proje Dosya Yapısı
 
 ## 4. Proje Dosya Yapısı
 
@@ -153,7 +152,6 @@ Alınan öneriler incelenmiş, gerekli komutlar kendi Linux ortamımda uygulanm�
 
 Projenin kurulumu, yapılandırılması, test edilmesi ve son kontrolleri tarafımdan gerçekleştirilmiştir.
 
-## 6. Sonuç
 
 ## 6. Sonuç
 
