@@ -1,0 +1,14 @@
+===== LISTENING TCP PORT =====
+LISTEN 0      511           0.0.0.0:8561      0.0.0.0:*          
+LISTEN 0      511              [::]:8561         [::]:*          
+===== HTTP RESPONSE =====
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Wed, 09 Dec 2026 00:00:32 GMT
+Content-Type: text/html
+Content-Length: 551
+Last-Modified: Wed, 09 Dec 2026 00:00:05 GMT
+Connection: keep-alive
+ETag: "6b189a05-227"
+Accept-Ranges: bytes
+
