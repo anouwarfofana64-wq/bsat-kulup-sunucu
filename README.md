@@ -144,20 +144,23 @@ bsat-kulup-sunucu/
     └── 7-yedek.txt
 ```
 
+
 ## 5. Yapay Zekâ Kullanımı
 
-Bu proje hazırlanırken yapay zekâdan bazı Linux komutlarını, Nginx yapılandırmasını, Bash betiklerini ve karşılaşılan hataları anlamak için destek alınmıştır.
+Proje sırasında Linux komutları, Nginx yapılandırması, Bash betikleri ve karşılaşılan hataların çözümü hakkında yapay zekâdan destek alınmıştır.
 
-Verilen açıklamalar incelenmiş, komutlar Linux ortamında uygulanmış ve sonuçları kontrol edilmiştir.
+Alınan öneriler incelenmiş, gerekli komutlar kendi Linux ortamımda uygulanmış ve sonuçları kontrol edilmiştir.
 
-Projenin kurulumu, test edilmesi ve son kontrolleri tarafımdan gerçekleştirilmiştir.
+Projenin kurulumu, yapılandırılması, test edilmesi ve son kontrolleri tarafımdan gerçekleştirilmiştir.
 
 ## 6. Sonuç
 
-Bu proje kapsamında Ubuntu üzerinde çalışan bir kulüp web sunucusu oluşturulmuştur.
+## 6. Sonuç
 
-Nginx kullanılarak duyuruların yayınlandığı web sayfası yapılandırılmıştır. Bash ve cron sayesinde duyuruların otomatik olarak güncellenmesi sağlanmıştır.
+Bu proje kapsamında Ubuntu üzerinde çalışan bir kulüp web sunucusu kurulmuştur.
+
+Nginx kullanılarak kulüp duyurularının yayınlandığı bir web sayfası hazırlanmıştır. Bash betiği ve cron görevi sayesinde duyuruların otomatik olarak güncellenmesi sağlanmıştır.
 
 Ayrıca ağ bağlantısı, servis durumu, sistem günlükleri ve yedekleme işlemleri kontrol edilmiştir.
 
-Bu çalışma sayesinde Linux sistem yönetimi ve sunucu yapılandırması konularında uygulamalı deneyim kazanılmıştır.
+Bu proje sayesinde Linux sistem yönetimi, web sunucusu yapılandırması ve otomatik görevlerin kullanımı konusunda pratik deneyim kazanılmıştır.
