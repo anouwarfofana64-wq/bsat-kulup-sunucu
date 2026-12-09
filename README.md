@@ -10,8 +10,7 @@ Proje boyunca Linux komutları, dosya ve klasör izinleri, kullanıcı ve grup y
 
 ## 2. Öğrenci Bilgileri
 
-- **Ad Soyad:** Zaid Aanouwar Fofana
-- **Öğrenci Numarası:** B241200561
+- **Ad Soyad:** Zaid Aanouwar Fofanas
 - **Ders:** Bilişim Sistemleri Altyapı ve Teknolojileri
 - **Proje:** Kulüp Sunucusu
 - **Sunucu Portu:** 8561
