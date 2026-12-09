@@ -119,7 +119,6 @@ Kanıt dosyası: `kanitlar/7-yedek.txt`
 
 ## 4. Proje Dosya Yapısı
 
-```text
 bsat-kulup-sunucu/
 │
 ├── README.md
@@ -129,13 +128,15 @@ bsat-kulup-sunucu/
 └── kanitlar/
     ├── 1-makine.txt
     ├── 2-klasor.txt
-    ├── 3-nginx.txt
     ├── 3-nginx-ayar.txt
+    ├── 3-nginx.txt
     ├── 4-cron.txt
+    ├── 4-nginx-port.txt
     ├── 5-ag.txt
+    ├── 5-duyuru.txt
+    ├── 6-cron.txt
     ├── 6-gunluk.txt
     └── 7-yedek.txt
-```
 
 ## 5. Yapay Zekâ Kullanımı
 
