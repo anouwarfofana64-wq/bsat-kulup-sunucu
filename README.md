@@ -145,18 +145,21 @@ bsat-kulup-sunucu/
 
 ## 5. Yapay Zekâ Kullanımı
 
-Proje sürecinde bazı Linux komutları, Nginx yapılandırması ve Bash betikleri hakkında bilgi edinmek için yapay zekâ desteğinden yararlanılmıştır.
+Proje sırasında bazı Linux komutlarını, Nginx ayarlarını ve Bash betiklerini öğrenmek için yapay zekâ desteğinden yararlanılmıştır.
 
-Alınan bilgiler incelenmiş ve gerekli komutlar Ubuntu ortamında uygulanarak test edilmiştir. Karşılaşılan hatalar araştırılmış ve çözümleri kontrol edilmiştir.
+Alınan bilgiler incelenmiş ve Ubuntu (WSL) ortamında uygulanarak test edilmiştir.
 
-Projenin kurulumu, yapılandırılması ve test işlemleri uygulamalı olarak gerçekleştirilmiştir.
+Projenin kurulumu, yapılandırılması, test edilmesi ve son kontrolleri tarafımdan gerçekleştirilmiştir.
+
 
 ## 6. Sonuç
 
 Bu proje kapsamında Ubuntu (WSL) üzerinde çalışan bir kulüp web sunucusu kurulmuştur.
 
-Nginx kullanılarak 8561 portunda çalışan bir web sayfası hazırlanmıştır. Bash betiği ve CRON görevi kullanılarak kulüp duyurularının otomatik olarak güncellenmesi sağlanmıştır.
+Nginx kullanılarak 8561 portunda çalışan bir web sayfası oluşturulmuş ve kulüp duyuruları yayınlanmıştır.
 
-Proje sırasında Nginx yapılandırması, ağ bağlantısı, servis kontrolü, sistem günlükleri ve yedekleme işlemleri test edilmiştir.
+Bash betiği ve CRON görevi sayesinde duyuruların her 5 dakikada bir otomatik olarak güncellenmesi sağlanmıştır.
 
-Sonuç olarak, Linux sunucu yönetimi ve web sunucusu yapılandırması konularında uygulamalı deneyim kazanılmıştır.
+Ayrıca HTTP bağlantısı, ağ portu, Nginx servis durumu, sistem günlükleri ve yedekleme işlemleri test edilmiştir.
+
+Proje sonunda Linux sistem yönetimi, web sunucusu yapılandırması ve otomatik görevler konusunda uygulamalı deneyim kazanılmıştır.
