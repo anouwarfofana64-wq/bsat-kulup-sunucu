@@ -1,62 +1,155 @@
-# BSAT Kulüp Sunucusu
+# BSAT – Bilişim Kulübü Sunucusu
 
-## 1. Projenin Amaci
+## 1. Proje Hakkında
 
-Bu proje, BSAT kulubunun duyurularini bir Linux sunucusu uzerinden yayinlamak icin hazirlanmistir.
+Bu proje, Bilişim Sistemleri Altyapı ve Teknolojileri dersi kapsamında hazırlanmıştır.
 
-Sunucu yonetiminde Linux komutlari, Nginx web sunucusu, Cron otomasyonu ve Git kullanilmistir.
+Projenin amacı, Linux ortamında Nginx kullanarak Bilişim Kulübü için çalışan bir web sunucusu oluşturmaktır. Sunucu, kulüp etkinlikleri ve duyurularını bir web sayfasında yayınlamak için yapılandırılmıştır.
 
-## 2. Kullanilan Teknolojiler
+Proje boyunca Linux komutları, dosya ve klasör izinleri, kullanıcı ve grup yönetimi, Bash betikleri, cron, ağ yönetimi, servisler, sistem günlükleri, yedekleme ve Git kullanılmıştır.
 
-- Linux (Ubuntu)
-- Nginx Web Server
-- Bash Script
-- Cron
-- Git ve GitHub
+## 2. Öğrenci Bilgileri
 
-## 3. Proje Dosyalari
+- **Ad Soyad:** Zaid Aanouwar Fofana
+- **Ders:** Bilişim Sistemleri Altyapı ve Teknolojileri
+- **Proje:** Kulüp Sunucusu
+- **Sunucu Portu:** 8561
+- **İşletim Sistemi:** Ubuntu (WSL)
+- **Web Sunucusu:** Nginx
 
-- `duyurular.txt` : Kulup duyurularini icerir.
-- `duyuru.sh` : Duyurulari HTML sayfasina aktarir.
-- `index.html` : Web sitesinin ana sayfasidir.
-- `kanitlar/` : Proje boyunca yapilan islemlerin kanit dosyalarini icerir.
+## 3. Proje Adımları
 
-## 4. Web Sunucusu
+### Adım 0 – GitHub Deposu ve Ortamın Hazırlanması
 
-Nginx kullanilarak kulup web sitesi yayinlanmistir.
+GitHub üzerinde `bsat-kulup-sunucu` adında herkese açık bir depo oluşturuldu.
 
-Web sitesi:
-`http://localhost`
+SSH anahtarı kullanılarak GitHub bağlantısı yapılandırıldı ve depo Ubuntu ortamına klonlandı.
 
-Web dosyalarinin bulundugu dizin:
-`/srv/kulup/`
+Proje dosyalarını ve işlem kanıtlarını düzenli tutmak için `kanitlar` klasörü oluşturuldu.
 
-## 5. Otomatik Duyuru Sistemi
+### Adım 1 – Makinenin Tanınması
 
-`duyuru.sh` scripti, duyurular.txt dosyasindaki bilgileri okuyarak index.html dosyasini otomatik olusturur.
+Sunucunun çalıştığı Linux ortamının temel sistem bilgileri incelendi.
 
-Script ayrica toplam duyuru sayisini ve son guncelleme tarihini sayfaya ekler.
+- `free`: Bellek bilgilerini görüntülemek için.
+- `df`: Disk kullanımını kontrol etmek için.
+- `nproc`: İşlemci çekirdeği sayısını öğrenmek için.
+- `ip`: Ağ arayüzlerini ve IP adreslerini görüntülemek için.
 
-## 6. Cron Otomasyonu
+Komutların çıktıları `kanitlar/1-makine.txt` dosyasına kaydedildi.
 
-Cron kullanilarak duyuru scriptinin her 5 dakikada bir otomatik calismasi saglanmistir.
+### Adım 2 – Kulüp Klasörünün Oluşturulması
 
-Zamanlama:
-`*/5 * * * *`
+Sunucu dosyalarının tutulacağı `/srv/kulup` klasörü oluşturuldu.
 
-## 7. Yedekleme
+`kulup` adında bir grup oluşturularak mevcut kullanıcı bu gruba eklendi.
 
-Web sitesi dosyalari tar.gz formatinda arsivlenerek yedeklenmistir.
+Klasörün sahibi ve grup bilgileri ayarlandı. İzinler, sahibin ve grubun okuma, yazma ve çalıştırma; diğer kullanıcıların ise yalnızca okuma ve çalıştırma yetkisine sahip olacağı şekilde düzenlendi.
 
-Yedekleme dizini:
-`~/yedek/`
+İşlemlerin çıktıları `kanitlar/2-klasor.txt` dosyasına kaydedildi.
 
-## 8. Git ve GitHub
+### Adım 3 – Nginx Web Sunucusunun Kurulması
 
-Proje dosyalari Git ile takip edilmistir.
+Nginx paketi Ubuntu ortamına kuruldu.
 
-Yapilan degisiklikler commit edilerek GitHub deposuna gonderilmistir.
+Varsayılan Nginx yapılandırma dosyası düzenlenerek sunucunun `8561` portunu dinlemesi sağlandı.
 
-## 9. Sonuc
+Web sayfalarının kök dizini `/srv/kulup` olarak ayarlandı.
 
-Bu proje ile Linux sunucu yonetimi, Nginx kurulumu, web sitesi yayinlama, Bash script yazimi, Cron ile otomasyon, yedekleme ve Git kullanimi uygulanmistir.
+Yapılandırma `nginx -t` komutuyla kontrol edildi ve Nginx servisi yeniden başlatılarak etkinleştirildi. Ayrıca sistem başlangıcında otomatik çalışması sağlandı.
+
+Kanıt dosyaları:
+
+- `kanitlar/3-nginx.txt`
+- `kanitlar/3-nginx-ayar.txt`
+
+### Adım 4 – Duyuru Betiği ve Cron Yapılandırması
+
+Kulüp duyuruları `duyurular.txt` dosyasında tutuldu. Dosyaya etkinlik duyuruları eklendi.
+
+`duyuru.sh` adlı Bash betiği oluşturuldu. Bu betik:
+
+- Duyuru dosyasındaki satır sayısını hesaplar.
+- Güncel tarih ve saati alır.
+- Duyuruları HTML formatına dönüştürür.
+- Oluşturulan sayfayı `/srv/kulup/index.html` konumuna kaydeder.
+
+Betiğin düzenli olarak çalışması için cron yapılandırıldı ve her 5 dakikada bir çalışacak şekilde ayarlandı.
+
+Yeni bir duyuru eklenerek otomatik güncelleme kontrol edildi.
+
+Kanıt dosyası: `kanitlar/4-cron.txt`
+
+### Adım 5 – Ağ Bağlantısının Kontrol Edilmesi
+
+Nginx sunucusunun doğru portu dinleyip dinlemediği kontrol edildi.
+
+`ss` ve `grep` komutlarıyla TCP portu kontrol edildi.
+
+`curl` komutuyla `http://localhost:8561` adresine istek gönderildi ve HTTP yanıtı incelendi.
+
+Sunucunun başarılı şekilde yanıt verdiği ve `200 OK` durum kodunu döndürdüğü doğrulandı.
+
+Web sayfası ayrıca Windows tarayıcısı üzerinden kontrol edildi.
+
+Kanıt dosyası: `kanitlar/5-ag.txt`
+
+### Adım 6 – Sistem Günlüklerinin İncelenmesi
+
+Nginx servisinin systemd günlükleri ve erişim günlükleri incelendi.
+
+`journalctl` komutuyla servis kayıtları, `tail` komutuyla ise Nginx erişim günlüğünün son kayıtları görüntülendi.
+
+Erişim günlüklerinde istemci IP adresi, istek zamanı, istenen sayfa ve HTTP yanıt kodu kontrol edildi.
+
+Kanıt dosyası: `kanitlar/6-gunluk.txt`
+
+### Adım 7 – Yedekleme İşlemi
+
+Sunucu dosyalarının kaybolması durumunda kullanılabilmesi için yedekleme işlemi gerçekleştirildi.
+
+Ev dizininde `yedek` klasörü oluşturuldu.
+
+`/srv/kulup` klasörü, güncel tarihi içeren `kulup-YYYY-AA-GG.tar.gz` biçiminde sıkıştırılmış bir arşive kaydedildi.
+
+Oluşturulan arşivin içeriği açılmadan kontrol edildi.
+
+Kanıt dosyası: `kanitlar/7-yedek.txt`
+
+## 4. Proje Dosya Yapısı
+
+```text
+bsat-kulup-sunucu/
+│
+├── README.md
+├── duyuru.sh
+├── duyurular.txt
+│
+└── kanitlar/
+    ├── 1-makine.txt
+    ├── 2-klasor.txt
+    ├── 3-nginx.txt
+    ├── 3-nginx-ayar.txt
+    ├── 4-cron.txt
+    ├── 5-ag.txt
+    ├── 6-gunluk.txt
+    └── 7-yedek.txt
+```
+
+## 5. Yapay Zekâ Kullanımı
+
+Bu proje hazırlanırken yapay zekâdan bazı Linux komutlarını, Nginx yapılandırmasını, Bash betiklerini ve karşılaşılan hataları anlamak için destek alınmıştır.
+
+Verilen açıklamalar incelenmiş, komutlar Linux ortamında uygulanmış ve sonuçları kontrol edilmiştir.
+
+Projenin kurulumu, test edilmesi ve son kontrolleri tarafımdan gerçekleştirilmiştir.
+
+## 6. Sonuç
+
+Bu proje kapsamında Ubuntu üzerinde çalışan bir kulüp web sunucusu oluşturulmuştur.
+
+Nginx kullanılarak duyuruların yayınlandığı web sayfası yapılandırılmıştır. Bash ve cron sayesinde duyuruların otomatik olarak güncellenmesi sağlanmıştır.
+
+Ayrıca ağ bağlantısı, servis durumu, sistem günlükleri ve yedekleme işlemleri kontrol edilmiştir.
+
+Bu çalışma sayesinde Linux sistem yönetimi ve sunucu yapılandırması konularında uygulamalı deneyim kazanılmıştır.
